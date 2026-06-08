@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Leaf, BarChart3, Calculator, Lightbulb, Trophy, Menu, X } from 'lucide-react';
+import { Leaf, BarChart3, Calculator, Lightbulb, Trophy, Menu, X, Github } from 'lucide-react';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -49,6 +49,16 @@ export function Navbar() {
                 {item.name}
               </Link>
             ))}
+            <div className="h-6 w-px bg-border mx-2" />
+            <Link 
+              href="https://github.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="p-2 text-muted-foreground hover:text-primary transition-colors"
+              title="View on GitHub"
+            >
+              <Github className="h-5 w-5" />
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -84,6 +94,15 @@ export function Navbar() {
               {item.name}
             </Link>
           ))}
+          <Link 
+            href="https://github.com" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="block px-3 py-2 text-base font-medium text-muted-foreground flex items-center gap-3"
+          >
+            <Github className="h-5 w-5" />
+            GitHub Repository
+          </Link>
         </div>
       )}
     </nav>
