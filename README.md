@@ -40,7 +40,7 @@ EcoEcho is a modern, AI-powered web application designed to help individuals und
    ```
 
 3. Configure environment variables:
-   Create a `.env` file and add your Gemini API Key:
+   Create a `.env` file in the root directory and add your Gemini API Key:
    ```env
    GOOGLE_GENAI_API_KEY=your_api_key_here
    ```
@@ -51,6 +51,17 @@ EcoEcho is a modern, AI-powered web application designed to help individuals und
    ```
 
 Open [http://localhost:9002](http://localhost:9002) with your browser to see the result.
+
+## 📤 How to Push to GitHub
+
+If you are using this code for the first time, follow these steps in your terminal:
+
+1. **Initialize Git**: `git init`
+2. **Add Files**: `git add .`
+3. **Commit**: `git commit -m "Initial commit of EcoEcho"`
+4. **Create a Repo**: Create a new repository on [GitHub](https://github.com/new).
+5. **Connect to Remote**: `git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git`
+6. **Push**: `git push -u origin main`
 
 ## 📈 Roadmap
 
@@ -66,5 +77,3 @@ This project is licensed under the MIT License.
 ---
 
 *Made with ❤️ for a greener planet.*
-# carbon-footprint-platform
-# carbon-footprint-platform

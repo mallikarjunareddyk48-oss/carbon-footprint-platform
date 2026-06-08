@@ -1,7 +1,12 @@
 {
-  "name": "nextn",
-  "version": "0.1.0",
+  "name": "ecoecho-carbon-platform",
+  "version": "1.0.0",
   "private": true,
+  "description": "An AI-powered carbon footprint tracking and awareness platform.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/ecoecho.git"
+  },
   "scripts": {
     "dev": "next dev --turbopack -p 9002",
     "genkit:dev": "genkit start -- tsx src/ai/dev.ts",
